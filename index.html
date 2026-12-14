@@ -209,7 +209,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--red);width:16px;height
 
 <main>
 <style>
-.page-head{position:sticky;top:0;z-index:5;background:var(--bg);padding:18px 0 12px;border-bottom:1px solid var(--border-subtle);margin-bottom:14px}
+.page-head{position:sticky;top:0;z-index:5;background:var(--bg);margin-inline:-22px;padding:18px 22px 12px;border-bottom:1px solid var(--border-subtle);margin-bottom:14px}
 .ph-top{display:flex;gap:14px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
 .page-head h1{font-size:24px;font-weight:700;line-height:1.2}
 .page-head p{margin-top:3px;color:var(--text-2);font-size:14px}
@@ -305,7 +305,7 @@ input[type=color]{width:100%;height:36px;padding:2px;border:1px solid var(--bord
   .pvcol{border-left:none;border-top:1px solid var(--border);overflow:visible}
   .crumbs{display:none}
 }
-@media (max-width:600px){.listcol{padding:0 14px 40px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media (max-width:600px){.listcol{padding:0 14px 40px}.page-head{margin-inline:-14px;padding-inline:14px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
 </style>
   <section class="pvcol" aria-label="Cover preview">
     <div class="pv-head" id="pvHead"><div class="t">Preview</div><div class="s">Select a cover to see its crop.</div></div>
